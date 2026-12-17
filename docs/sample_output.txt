@@ -1,0 +1,23 @@
+
+Surprise 1-point rate hike
+ quarter  output_gap_pct  inflation_annual_pct  policy_rate_annual_pct  real_rate_annual_pct  unemployment_change_pct
+       0          -0.260                -0.350                   0.345                 0.520                    0.130
+       1          -0.130                -0.175                   0.172                 0.260                    0.065
+       2          -0.065                -0.088                   0.086                 0.130                    0.032
+       3          -0.032                -0.044                   0.043                 0.065                    0.016
+
+Supply shock (+2 pp inflation)
+ quarter  output_gap_pct  inflation_annual_pct  policy_rate_annual_pct  real_rate_annual_pct  unemployment_change_pct
+       0          -1.030                 2.574                   3.346                 2.059                    0.515
+       1          -0.515                 1.287                   1.673                 1.030                    0.257
+       2          -0.257                 0.644                   0.837                 0.515                    0.129
+       3          -0.129                 0.322                   0.418                 0.257                    0.064
+
+Demand boom (+1% of GDP)
+ quarter  output_gap_pct  inflation_annual_pct  policy_rate_annual_pct  real_rate_annual_pct  unemployment_change_pct
+       0           1.115                 3.644                   6.024                 3.108                   -0.557
+       1           0.892                 2.915                   4.819                 2.487                   -0.446
+       2           0.713                 2.332                   3.855                 1.989                   -0.357
+       3           0.571                 1.866                   3.084                 1.591                   -0.285
+
+Saved charts to /home/claude/projects/economic-shock-simulator/docs
